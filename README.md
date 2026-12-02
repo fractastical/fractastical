@@ -1,6 +1,6 @@
 # Joel Dietz
 
-**Metascience · Formal Methods · Bioengineer · Entrepeneur · Artist **
+**Metascience · Formal Methods · Bioengineer · Entrepeneur · Artist**
 
 I design systems for understanding and building **intelligence across scales**—from artificial agents and biological cells to markets, institutions, and cultures.
 
